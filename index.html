@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foxhayes Garage — MOT &amp; Car Servicing, Exwick, Exeter | Book Your MOT</title>
+<meta name="description" content="Independent MOT testing, servicing, repairs and diagnostics on Exwick Road, Exeter. Plain-speaking local garage — book your MOT online or call. Serving Exwick, St Thomas and west Exeter.">
+<meta property="og:title" content="Foxhayes Garage — MOT & Servicing, Exwick, Exeter">
+<meta property="og:description" content="Book your MOT with a trusted local garage on Exwick Road. No jargon, no surprises.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://foxhayesgarage.co.uk/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Foxhayes Garage",
+  "description": "Independent MOT testing, servicing, repairs and diagnostics garage in Exwick, Exeter.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Exwick Road",
+    "addressLocality": "Exwick, Exeter",
+    "addressRegion": "Devon",
+    "postalCode": "EX4 2AT",
+    "addressCountry": "GB"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 50.7290, "longitude": -3.5470 },
+  "telephone": "+441392000000",
+  "url": "https://foxhayesgarage.co.uk",
+  "priceRange": "££",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "17:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:30", "closes": "12:30" }
+  ]
+}
+</script>
+<style>
+:root{
+  --steel:#33597d; --steel-deep:#22405c; --yellow:#f5c518; --yellow-deep:#d4a606;
+  --white:#ffffff; --grey:#f2f5f8; --ink:#1d2733; --ink-soft:#51606f; --line:#dde4ec;
+  --disp:'Barlow Condensed',sans-serif; --sans:'Barlow',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--white);line-height:1.6;font-size:16.5px}
+h1,h2,h3{font-family:var(--disp);font-weight:700;line-height:1.05;text-transform:uppercase;letter-spacing:.01em}
+h1{font-size:clamp(2.6rem,9vw,4.2rem)}
+h2{font-size:clamp(1.9rem,5.5vw,2.7rem);margin-bottom:.7rem}
+section{padding:4rem 1.25rem}
+.wrap{max-width:1020px;margin:0 auto}
+.eyebrow{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--steel);font-weight:600;margin-bottom:.5rem}
+.muted{color:var(--ink-soft)}
+.btn{display:inline-block;background:var(--yellow);color:var(--ink);padding:.95rem 2rem;border-radius:6px;text-decoration:none;font-weight:600;font-size:1rem;border:none;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--yellow-deep)}
+.btn--steel{background:var(--steel);color:#fff}
+.btn--steel:hover{background:var(--steel-deep)}
+
+/* Sticky call button */
+.call-fab{position:fixed;bottom:1rem;left:1rem;right:1rem;z-index:90;background:var(--yellow);color:var(--ink);text-align:center;padding:1rem;border-radius:10px;font-weight:700;font-size:1.05rem;text-decoration:none;box-shadow:0 6px 24px rgba(29,39,51,.3)}
+@media(min-width:760px){.call-fab{left:auto;right:1.5rem;bottom:1.5rem;padding:1rem 1.6rem;border-radius:999px}}
+
+nav{position:sticky;top:0;z-index:50;background:var(--steel);color:#fff}
+.nav-inner{max-width:1020px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:.8rem 1.25rem}
+.logo{font-family:var(--disp);font-size:1.45rem;font-weight:700;color:#fff;text-decoration:none;text-transform:uppercase}
+.logo span{color:var(--yellow)}
+.nav-links{display:none;gap:1.5rem;list-style:none}
+.nav-links a{color:#cfdbe8;text-decoration:none;font-size:.92rem;font-weight:500}
+.nav-links a:hover{color:#fff}
+@media(min-width:760px){.nav-links{display:flex}}
+
+.hero{background:linear-gradient(165deg,var(--steel) 0%,var(--steel-deep) 100%);color:#fff;padding:4.5rem 1.25rem 5rem;text-align:center}
+.hero h1 em{font-style:normal;color:var(--yellow)}
+.hero p.lede{max-width:33rem;margin:1.2rem auto 2rem;color:#cfdbe8;font-size:1.1rem}
+.trust-row{display:flex;gap:1.6rem;justify-content:center;flex-wrap:wrap;margin-top:2.4rem;font-size:.88rem;color:#cfdbe8}
+.trust-row span strong{color:var(--yellow);display:block;font-family:var(--disp);font-size:1.5rem}
+
+.grid{display:grid;gap:1.2rem;margin-top:2rem}
+@media(min-width:680px){.grid--2{grid-template-columns:1fr 1fr}.grid--4{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.grid--4{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--grey);border-radius:12px;padding:1.5rem;border-top:4px solid var(--yellow)}
+.card h3{font-size:1.25rem;color:var(--steel);margin-bottom:.4rem}
+.card p{font-size:.92rem;color:var(--ink-soft)}
+.card .price{font-family:var(--disp);font-size:1.3rem;color:var(--ink);display:block;margin-top:.7rem}
+
+.why{background:var(--grey)}
+.why-list{list-style:none;margin-top:1.4rem;max-width:40rem}
+.why-list li{padding:.6rem 0 .6rem 2rem;position:relative}
+.why-list li::before{content:"✓";position:absolute;left:0;top:.55rem;width:1.3rem;height:1.3rem;background:var(--yellow);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:700}
+.why-list strong{display:block}
+.why-list span{font-size:.9rem;color:var(--ink-soft)}
+
+.reviews .grid--3{display:grid;gap:1.2rem;margin-top:2rem}
+@media(min-width:820px){.reviews .grid--3{grid-template-columns:repeat(3,1fr)}}
+.review{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.4rem}
+.review .stars{color:var(--yellow-deep);letter-spacing:.15em;margin-bottom:.5rem}
+.review p{font-size:.92rem;color:var(--ink-soft);font-style:italic}
+.review cite{display:block;margin-top:.7rem;font-size:.85rem;font-style:normal;font-weight:600}
+
+.form-card{max-width:620px;margin:2rem auto 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.8rem 1.5rem;text-align:left;box-shadow:0 8px 30px rgba(29,39,51,.08)}
+.field{margin-bottom:1.05rem}
+.field label{display:block;font-size:.85rem;font-weight:600;margin-bottom:.35rem}
+.field input,.field select,.field textarea{width:100%;padding:.75rem .9rem;border:1.5px solid var(--line);border-radius:8px;font-family:var(--sans);font-size:.95rem}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--steel);border-color:var(--steel)}
+.field-row{display:grid;gap:1.05rem}
+@media(min-width:560px){.field-row{grid-template-columns:1fr 1fr}}
+.form-note{font-size:.8rem;color:var(--ink-soft);margin-top:.8rem}
+.form-success{display:none;background:#eef6ee;border:1.5px solid #4c9a52;border-radius:10px;padding:1.1rem;margin-top:1rem;font-size:.95rem}
+
+.reminder{background:var(--steel);color:#fff;text-align:center}
+.reminder .eyebrow{color:var(--yellow)}
+.reminder .form-card{box-shadow:none}
+
+.hours{list-style:none;margin-top:1rem}
+.hours li{display:flex;justify-content:space-between;padding:.45rem 0;border-bottom:1px dashed var(--line);font-size:.95rem;max-width:22rem}
+.map-embed{border-radius:14px;overflow:hidden;min-height:320px;border:1px solid var(--line)}
+.map-embed iframe{width:100%;height:100%;min-height:320px;border:0}
+.find .wrap{display:grid;gap:2.5rem}
+@media(min-width:820px){.find .wrap{grid-template-columns:1fr 1fr}}
+
+footer{background:var(--steel-deep);color:#a9bdd1;text-align:center;padding:2.5rem 1.25rem 6rem;font-size:.85rem}
+footer a{color:var(--yellow)}
+</style>
+</head>
+<body>
+
+<a class="call-fab" href="tel:+441392000000">📞 Call the garage — 01392 000 000</a>
+
+<nav aria-label="Main">
+  <div class="nav-inner">
+    <a class="logo" href="#top">Foxhayes <span>Garage</span></a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why">Why Local</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#book">Book MOT</a></li>
+      <li><a href="#find-us">Find Us</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <p class="eyebrow" style="color:var(--yellow)">Independent Garage · Exwick Road, Exeter</p>
+  <h1>MOT due? <em>Sorted.</em></h1>
+  <p class="lede">MOTs, servicing, repairs and diagnostics from a local garage that tells you what your car needs — and what it doesn't.</p>
+  <a class="btn" href="#book">Book your MOT</a>
+  <a class="btn btn--steel" href="tel:+441392000000" style="margin-left:.5rem">Or just call us</a>
+  <div class="trust-row">
+    <span><strong>Class 4</strong>MOT testing station</span>
+    <span><strong>All makes</strong>petrol, diesel &amp; hybrid</span>
+    <span><strong>No jargon</strong>plain answers, fair prices</span>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <p class="eyebrow">Services</p>
+    <h2>What we do, day in, day out</h2>
+    <div class="grid grid--4">
+      <div class="card"><h3>MOT Testing</h3><p>Class 4 MOTs while you wait or drop-and-go. Free retest within 10 working days.</p><span class="price">from £45</span></div>
+      <div class="card"><h3>Servicing</h3><p>Interim and full services to manufacturer schedule — stamps your book, keeps your warranty.</p><span class="price">from £95</span></div>
+      <div class="card"><h3>Repairs</h3><p>Brakes, clutches, suspension, exhausts. Quoted before we touch a spanner.</p><span class="price">quoted first</span></div>
+      <div class="card"><h3>Diagnostics</h3><p>Warning light on? We read it, explain it in English, and only fix what needs fixing.</p><span class="price">from £40</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <p class="eyebrow">Why choose a local garage?</p>
+    <h2>Because we see you next year too</h2>
+    <ul class="why-list">
+      <li><strong>No upselling</strong><span>Chains hit targets. We keep neighbours. If it can safely wait, we'll say "it can wait".</span></li>
+      <li><strong>You talk to the person fixing your car</strong><span>Not a service desk, not a call centre — the actual mechanic.</span></li>
+      <li><strong>Walkable from Exwick &amp; St Thomas</strong><span>Drop the car, walk home, kettle on. We'll call when it's done.</span></li>
+      <li><strong>Honest MOTs</strong><span>We test to the standard — and show you any failure point on the car, not just on paper.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap" style="text-align:center">
+    <p class="eyebrow">Reviews</p>
+    <h2>Don't take our word for it</h2>
+    <!-- Replace with real Google reviews (copy text + first names, or use a widget like Elfsight/SociableKit) -->
+    <div class="grid--3">
+      <div class="review"><div class="stars">★★★★★</div><p>"Failed my MOT at a chain, took it here for a second opinion — half the 'failures' weren't. Honest garage."</p><cite>— Placeholder review, Exwick</cite></div>
+      <div class="review"><div class="stars">★★★★★</div><p>"Phoned at 8, MOT'd by lunch. Explained everything without making me feel daft."</p><cite>— Placeholder review, St Thomas</cite></div>
+      <div class="review"><div class="stars">★★★★★</div><p>"Been bringing both cars here for years. Fair prices, no surprises, ever."</p><cite>— Placeholder review, Exeter</cite></div>
+    </div>
+  </div>
+</section>
+
+<section id="book" style="background:var(--grey)">
+  <div class="wrap" style="text-align:center">
+    <p class="eyebrow">Book Your MOT</p>
+    <h2>Request a slot — we'll confirm by phone</h2>
+    <!-- SETUP: replace YOUR_FORM_ID with your Formspree form ID -->
+    <form class="form-card" id="mot-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <div class="field-row">
+        <div class="field"><label for="name">Name</label><input id="name" name="name" required autocomplete="name"></div>
+        <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" required autocomplete="tel"></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="reg">Vehicle reg</label><input id="reg" name="registration" placeholder="e.g. WK24 ABC" required style="text-transform:uppercase"></div>
+        <div class="field"><label for="date">Preferred date</label><input id="date" name="preferred_date" type="date" required></div>
+      </div>
+      <div class="field">
+        <label for="service">What do you need?</label>
+        <select id="service" name="service" required>
+          <option value="">Choose…</option>
+          <option>MOT</option><option>MOT + Service</option><option>Service</option><option>Repair / Diagnostics</option>
+        </select>
+      </div>
+      <div class="field"><label for="notes">Anything we should know? (optional)</label><textarea id="notes" name="notes" rows="2" placeholder="e.g. brakes squealing, warning light on"></textarea></div>
+      <button class="btn" type="submit" style="width:100%">Request MOT booking</button>
+      <p class="form-note">We confirm every booking by phone — nothing is final until you hear from us.</p>
+      <div class="form-success" id="mot-success">Request received — we'll ring you to confirm your slot. 🔧</div>
+    </form>
+  </div>
+</section>
+
+<section class="reminder">
+  <div class="wrap">
+    <p class="eyebrow">Never miss it again</p>
+    <h2>Free MOT reminder, once a year</h2>
+    <p style="color:#cfdbe8;max-width:32rem;margin:0 auto">Tell us your reg and when your MOT's due — we'll nudge you a few weeks before, by email or text. No spam, just the nudge.</p>
+    <!-- SETUP: second Formspree form (or same one) — replace YOUR_REMINDER_FORM_ID -->
+    <form class="form-card" id="reminder-form" action="https://formspree.io/f/YOUR_REMINDER_FORM_ID" method="POST">
+      <div class="field-row">
+        <div class="field"><label for="r-reg" style="color:var(--ink)">Vehicle reg</label><input id="r-reg" name="registration" required style="text-transform:uppercase"></div>
+        <div class="field"><label for="r-due" style="color:var(--ink)">MOT due (month)</label><input id="r-due" name="mot_due" type="month" required></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="r-email" style="color:var(--ink)">Email</label><input id="r-email" name="email" type="email" autocomplete="email"></div>
+        <div class="field"><label for="r-phone" style="color:var(--ink)">Mobile (for SMS)</label><input id="r-phone" name="mobile" type="tel" autocomplete="tel"></div>
+      </div>
+      <button class="btn" type="submit" style="width:100%">Set my reminder</button>
+      <p class="form-note">Give us at least one way to reach you. One reminder a year — that's the lot.</p>
+      <div class="form-success" id="reminder-success">Done — we'll give you a shout before it's due. 📅</div>
+    </form>
+  </div>
+</section>
+
+<section class="find" id="find-us">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Find Us</p>
+      <h2>Exwick Road, Exeter</h2>
+      <p class="muted">On the main road through Exwick, five minutes from St Thomas. <a href="tel:+441392000000" style="color:var(--steel);font-weight:600">01392 000 000</a></p>
+      <ul class="hours">
+        <li><span>Monday – Friday</span><span>8am – 5:30pm</span></li>
+        <li><span>Saturday</span><span>8:30am – 12:30pm</span></li>
+        <li><span>Sunday</span><span style="color:#a85b5b">Closed</span></li>
+      </ul>
+    </div>
+    <div class="map-embed">
+      <iframe title="Map to Foxhayes Garage, Exwick Road, Exeter" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=Exwick+Road,+Exeter&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p><strong style="color:#fff">Foxhayes Garage</strong> · Exwick Road, Exeter · <a href="tel:+441392000000">01392 000 000</a></p>
+  <p style="margin-top:.4rem">MOT Exeter · Garage Exwick · Car service St Thomas Exeter · Independent MOT testing station</p>
+</footer>
+
+<script>
+function wireForm(formId, successId, label){
+  const f=document.getElementById(formId);
+  f.addEventListener('submit',async e=>{e.preventDefault();const b=f.querySelector('button');b.disabled=true;b.textContent='Sending…';
+  try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}});
+  if(r.ok){f.reset();document.getElementById(successId).style.display='block';b.textContent='Sent ✓';}else throw 0;}
+  catch{b.disabled=false;b.textContent=label;alert("That didn't send — please call us on 01392 000 000.");}});
+}
+wireForm('mot-form','mot-success','Request MOT booking');
+wireForm('reminder-form','reminder-success','Set my reminder');
+</script>
+</body>
+</html>
